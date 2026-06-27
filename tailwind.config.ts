@@ -15,11 +15,11 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-        display: ['"Cinzel Decorative"', '"Playfair Display"', 'Georgia', 'serif'],
-        accent: ['"Cinzel"', '"Cormorant Garamond"', 'Georgia', 'serif'],
-        body: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+        sans: ['"Montserrat"', 'sans-serif'],
+        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+        display: ['"Playfair Display"', 'Georgia', 'serif'],
+        accent: ['"Montserrat"', 'sans-serif'],
+        body: ['"Montserrat"', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",

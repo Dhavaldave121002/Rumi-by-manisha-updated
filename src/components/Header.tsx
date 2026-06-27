@@ -68,16 +68,16 @@ const Header = () => {
                 whileHover={{ scale: 1.02 }}
                 className="text-center"
               >
-                <h1 className={`font-display font-medium tracking-wide transition-all duration-500 text-gradient-gold ${isScrolled
+                <h1 className={`font-display font-medium tracking-[0.15em] transition-all duration-500 text-gradient-gold ${isScrolled
                   ? "text-2xl md:text-3xl"
                   : "text-3xl md:text-5xl"
                   }`}>
                   RUMI
                 </h1>
-                <p className={`font-accent tracking-[0.3em] transition-all duration-500 text-gold ${isScrolled
-                  ? "text-[11px]"
-                  : "text-[13px]"
-                  } -mt-1`}>
+                <p className={`font-accent tracking-[0.3em] transition-all duration-500 text-gradient-gold ${isScrolled
+                  ? "text-[13px]"
+                  : "text-[15px]"
+                  } mt-1`}>
                   By Manisha
                 </p>
               </motion.div>
@@ -194,20 +194,19 @@ const Header = () => {
               className="fixed left-0 top-0 bottom-0 w-80 bg-background z-50 shadow-elegant"
             >
               <div className="p-6">
-                <div className="flex justify-between items-center mb-10">
-                  <div>
-                    <h1 className="font-display text-2xl font-medium tracking-wide text-gradient-gold">
-                      RUMI
-                    </h1>
-                    <p className="font-accent text-[10px] tracking-[0.3em] text-gold">
-                      By Manisha
-                    </p>
+                <div className="flex justify-between items-center mb-4">
+                  <div className="flex items-center justify-center">
+                    <img
+                      src="/logo1.png"
+                      alt="Rumi Monogram"
+                      className="h-20 w-auto object-contain mix-blend-lighten"
+                    />
                   </div>
                   <motion.button
                     whileHover={{ scale: 1.1, rotate: 90 }}
                     whileTap={{ scale: 0.9 }}
                     onClick={() => setIsMobileMenuOpen(false)}
-                    className="p-2 text-foreground hover:text-primary transition-colors"
+                    className="p-2 text-gold hover:text-primary transition-colors -translate-y-2"
                     aria-label="Close menu"
                   >
                     <X className="w-6 h-6" />

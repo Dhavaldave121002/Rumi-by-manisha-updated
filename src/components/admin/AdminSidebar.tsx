@@ -60,7 +60,10 @@ const AdminSidebar = ({ isOpen, onClose }: AdminSidebarProps) => {
             >
                 {/* Header */}
                 <div className="h-16 flex items-center justify-between px-6 border-b border-border">
-                    <h2 className="font-display text-xl text-foreground">RUMI Admin</h2>
+                    <div className="flex items-center gap-3">
+                        <img src="/logo3.png" alt="Rumi" className="h-12 w-12 object-contain mix-blend-lighten" />
+                        <h2 className="font-display text-xl text-foreground">RUMI Admin</h2>
+                    </div>
                     <button
                         onClick={onClose}
                         className="lg:hidden p-2 hover:bg-secondary rounded-lg transition-colors"
